@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VenueFlow AI | Prototype</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Left Panel: Ops Dashboard -->
+        <div class="panel ops-panel">
+            <header>
+                <h1>VenueFlow AI</h1>
+                <span class="badge">LIVE: OPERATIONS</span>
+            </header>
+
+            <div class="map-container">
+                <div class="stadium-map">
+                    <div class="concourse-ring"></div>
+                    <!-- Nodes -->
+                    <div class="node green" id="node-gate-b" style="top: 10%; left: 45%;">Gate B <br><span
+                            class="wait-time">1m wait</span></div>
+                    <div class="node yellow" id="node-stand-1" style="top: 40%; left: 20%;">Stand 1 <br><span
+                            class="wait-time">6m wait</span></div>
+                    <div class="node green" id="node-stand-3" style="top: 40%; left: 80%;">Stand 3 <br><span
+                            class="wait-time">0m wait</span></div>
+                    <div class="node green" id="node-restroom-s" style="bottom: 15%; left: 45%;">Restroom S <br><span
+                            class="wait-time">2m wait</span></div>
+                </div>
+            </div>
+
+            <div class="agent-log">
+                <h3>Agentic Orchestration Logs</h3>
+                <ul id="log-list">
+                    <li>[0s] [SYSTEM] All Edge CV Nodes Online.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Right Panel: Fan Mobile View -->
+        <div class="panel mobile-panel">
+            <div class="phone-mockup">
+                <div class="phone-header">
+                    <span>9:41</span>
+                    <div class="icons">📶 🔋</div>
+                </div>
+                <div class="phone-body">
+                    <div class="fan-profile">
+                        <h2>Hi, Sarah 👋</h2>
+                        <p>Section 112 • Row F</p>
+                    </div>
+
+                    <div class="status-card">
+                        <h3>Current Status</h3>
+                        <p>You are approaching <strong>Stand 1</strong>. Enjoy the game!</p>
+                    </div>
+
+                    <div class="notification-area" id="mobile-notifications">
+                        <!-- Notifications will be injected here via JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
